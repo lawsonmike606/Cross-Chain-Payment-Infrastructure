@@ -200,7 +200,6 @@
         (ok payment-id)
     )
 )
-
 (define-public (validate-cross-chain-payment
     (payment-id (buff 32))
     (signature (buff 65))
