@@ -153,7 +153,6 @@
 (define-private (is-chain-supported (chain-name (string-ascii 32)))
     (is-some (map-get? chain-configs { chain-name: chain-name }))
 )
-
 ;; Core payment functions
 (define-public (initiate-cross-chain-payment
     (recipient (buff 32))
