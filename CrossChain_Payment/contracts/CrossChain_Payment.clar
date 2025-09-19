@@ -339,7 +339,6 @@
         block: stacks-block-height
     })
 )
-
 (define-private (emit-payment-completed (payment-id (buff 32)))
     (print {
         event: "payment-completed",
