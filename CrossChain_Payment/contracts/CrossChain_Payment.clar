@@ -320,7 +320,6 @@
         min-validator-stake: (var-get min-validator-stake)
     }
 )
-
 ;; Events (using print for event logging)
 (define-private (emit-payment-initiated (payment-id (buff 32)) (sender principal) (amount uint))
     (print {
