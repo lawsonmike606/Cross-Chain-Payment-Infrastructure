@@ -291,7 +291,6 @@
         (ok true)
     )
 )
-
 ;; Query functions
 (define-read-only (get-payment (payment-id (buff 32)))
     (map-get? payments { payment-id: payment-id })
