@@ -251,7 +251,6 @@
         )
     )
 )
-
 (define-public (claim-refund (payment-id (buff 32)))
     (let (
         (payment (unwrap! (map-get? payments { payment-id: payment-id }) ERR_PAYMENT_NOT_FOUND))
